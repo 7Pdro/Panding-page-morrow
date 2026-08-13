@@ -1,0 +1,459 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+@font-face {
+    font-family: slopdogz;
+    src: url(Slopdogz_PERSONAL_USE_ONLY.otf);
+}
+
+@font-face {
+    font-family: Druk Wide Bold Bold; 
+    src: url(DrukWideBold.ttf);
+}
+
+@font-face {
+    font-family: dotSans; 
+    src: url(42dotsans-regular.ttf);
+}
+
+.mãe1 {
+  display: grid;
+  grid-template-columns: 50% 50%; 
+  width: 100%;
+  height: 963px; 
+  box-sizing: border-box;
+  background-color: #79AA82; 
+  position: relative;
+  overflow: hidden;
+  z-index: 2;
+}
+
+.Quad1 {
+  width: 900px;
+  height: 550px;
+  margin-top: 23%;
+  margin-left: 21%;
+  border-radius: 28px;
+  background-color: #4E6D53;
+}
+
+.Quad2 {
+width: 550px;
+  height: 950px;
+  position: absolute;
+  top: 10%;
+  left: 55%;
+  border-radius: 97px;
+  background-color: #99CDA2;
+  z-index: -1;
+}
+
+.Modelo {position: absolute;
+left: 38%;
+top: -5%;
+height: 1200px;
+width: auto;
+z-index: 99;
+overflow: visible ;}
+
+.Esquerda {width: 100%;
+height: 963px;}
+
+h5 {font-family: Asset;
+font-weight: 400;
+font-style: Regular;
+font-size: 64px;
+line-height: 100%;
+text-align: center;
+margin-top: -52%;
+margin-left: 20%;
+color: white;
+}
+
+.texto-estilo {font-family: dotSans;
+font-size: 22px;
+color: white;
+margin-left: 34%;
+margin-top: -7%;
+}
+
+.botão-compre {width: 378px;
+height: 136px;
+top: 809px;
+left: 311px;
+opacity: 1;
+border-radius: 9px;
+background-color: #CDFFD6;
+border: none;
+font-family: Bebas Neue;
+font-weight: 400;
+font-style: Regular;
+font-size: 40px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+margin-left: 37%;
+margin-top: 3%;
+cursor: pointer;
+}
+
+.logo-topo {position: absolute;
+width: 130px;
+margin-left: 1.5%;
+margin-top: 1%;}
+
+.logo-morrow {font-family: Slopdogz;
+font-size: 54px;
+color: white;
+margin-left: 2.4%;
+margin-top: 7.5%;
+position: absolute;
+}
+
+.botão-compre:hover {box-shadow: 0px 4px 8px rgba(24, 97, 34, 0.25);}
+
+.header {
+  position: absolute;
+  top: 35px;
+  left: 200px;
+  display: flex;
+  gap: 40px; 
+  z-index: 100; 
+}
+
+.header-texto {
+  font-family: Bebas neue;
+  font-size: 30px;
+  color: white;
+  text-decoration: none;
+  position: relative;
+  padding-bottom: 6px;
+  letter-spacing: 1px;
+  transition: 0.2s;
+}
+
+.header-texto:hover {text-decoration: underline;}
+
+.mãe2 {
+  display: grid;
+  grid-template-columns: 30% 70%;
+  width: 100%;
+  height: 963px;
+  box-sizing: border-box;
+  z-index: 1;
+}
+
+.produto {
+  background-color: #4E3630;
+  display: flex;
+  flex-direction: column;
+  height: 963px;
+}
+
+.card-cima {
+  height: 65px;
+  background-color: #D3C2BB;
+  padding: 12px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+
+.produto-titulo {
+  font-weight: bold;
+  font-size: 26px;
+}
+
+.preço-antigo {
+  text-decoration: line-through;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.parcelas {
+  font-size: 18px;
+  color: #555;
+  margin-left: 4px;
+}
+
+.nota {
+  font-weight: bold;
+  font-size: 33px;
+}
+
+.estrela {
+  color: yellow;
+}
+
+.produto-imagem {
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.produto-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-baixo {
+  height: 100px;
+  background-color: #D3C2BB;
+  padding: 12px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.desconto {
+  font-weight: bold;
+  font-size: 30px;
+}
+
+.preço-desconto {
+  font-weight: bold;
+  font-size: 50px;
+  border-bottom: 5px solid #79AA82;
+}
+
+.informações {
+  width: 100%;
+  height: 963px;
+  background-color: #6C4D46;
+  position: relative;
+  z-index: 1;
+}
+
+h1 {
+  font-family: 'Slopdogz';
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 200px;
+  padding-left: 22%;
+  margin-top: 1%;
+  color: white;
+  z-index: 3;
+}
+
+h2 {
+  font-family: Bebas Neue;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 100px;
+  color: white;
+  padding-left: 22%;
+  margin-top: -130px;
+  margin-bottom: 185px;
+  z-index: 3;
+}
+
+h3 {
+  font-family: Bebas Neue;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 76px;
+  padding-left: 22%;
+  margin-top: -90px;
+  color: white;
+  z-index: 3;
+}
+
+h3 span {
+  color: #9C736A;
+}
+
+.botão-VerProd {
+  margin-bottom: 100px;
+  margin-left: 22%;
+  position: relative;
+  z-index: 3;
+}
+
+.botão-VerProduto {
+  background-image: linear-gradient(to left, #9C736A 50%, #5c3c35 50%);
+  background-size: 200% 100%;
+  background-position: left bottom;
+  transition: background-position 0.4s ease-in-out;
+  background-color: #382521;
+  font-family: Druk Wide Bold Bold;
+  width: 787px;
+  height: 137px;
+  left: 22%;
+  border-radius: 30px;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 50px;
+  color: white;
+  cursor: pointer;
+  z-index: 3;
+  border: none;  
+}
+
+.botão-VerProduto:hover {
+  background-position: right bottom;
+}
+
+#gambiarra {
+  font-family: 'Slopdogz PERSONAL USE', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 850px;
+  color: white;
+  opacity: 0.08; 
+  position: absolute;
+  top: -13.5%;
+  left: 18%;
+  z-index: 1; 
+  pointer-events: none;
+}
+
+.mãe3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 100%;
+  height: 963px;
+  box-sizing: border-box;
+  background-color: #B79C91;
+}
+
+.parte1 {
+  height: 963px;
+  position: relative;
+}
+
+.parte2 {
+  height: 963px;
+  position: relative;
+}
+
+.parte3 {
+  height: 963px;
+}
+
+.VivaSeuEstilo { 
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 220px;
+  line-height: 105%;
+  margin-left: -11%;
+  margin-top: 13%;
+  color: #314E37;
+}
+
+.subtituloViva {
+  font-family: Bebas Neue;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 40px;
+  line-height: 110%;
+  margin-left: 12%;
+  margin-top: -25%;
+}
+
+.logo {
+  position: absolute;
+  top: 4%;
+  left: 66%;
+}
+
+.linha {
+  position: absolute;
+  top: 11%;
+  left: 111%;
+}
+
+.CadaPeça {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 39px;
+  margin-left: 2%;
+  margin-top: 45%;
+  color: black;
+}
+
+.Brilho {
+  position: absolute;
+  left: 22%;
+  top: 12%;
+}
+
+.MorrowStyle {
+  font-family: slopdogz;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 75px;
+  margin-left: 26%;
+  color: #083528;
+}
+
+.moldura { 
+  width: 700px;
+  height: auto;
+  padding-top: 5%;
+}
+
+.Rodapé {
+  width: 100%;
+  background-color: #382521;
+  display: flex;
+  padding: 25px;
+  font-family: 'Inter', sans-serif;
+  box-sizing: border-box;
+}
+
+.RedesSociais {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.RedesSociaisSimbolos {
+  width: 40px;
+  height: 40px;
+  background-color: #B79C91;
+  border-radius: 50%;
+}
+
+.RodapéInformações {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-left: 3%;
+}
+
+h4 {
+  color: #B79C91;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  margin-top: 0;
+}
+
+.LinkRodape {
+  color: #9A7769;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.2s;
+}
+
+.LinkRodape:hover {
+  color: white;
+}
+
+.RodapéLogo {
+  margin-left: 15%;
+  width: 100px;
+  height: auto;
+}
+
+.RodapéFim {
+  color: white;
+  margin-left: 48%;
+}
